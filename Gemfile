@@ -71,4 +71,4 @@ end
 
 gem 'pagy'
 gem 'faker'
-gem "tailwindcss-rails", "~> 4.4"
+gem "tailwindcss-rails", "~> 4.5"
